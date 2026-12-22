@@ -4,4 +4,4 @@ Disallow: /editor
 Disallow: /editor.html
 Disallow: /api/
 
-Sitemap: https://www.stillyhomeservices.com/sitemap.xml
+Sitemap: https://www.stillypaint.com/sitemap.xml
