@@ -14,6 +14,17 @@
   ],
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.stillyhomeservices.com"
+        }
+      ],
+      "destination": "https://www.stillypaint.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/winter",
       "destination": "/",
       "permanent": false
